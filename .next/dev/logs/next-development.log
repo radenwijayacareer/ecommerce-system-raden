@@ -1,0 +1,296 @@
+[00:00:00.938] Server  LOG      ✓ Ready in 601ms
+[00:00:04.048] Server  WARN    You are using Xendit's TEST secret key. Please use your LIVE secret key when you are ready to go live.
+[00:00:04.058] Browser LOG     Fetching products from API...
+[00:00:04.070] Server  LOG     Connected to PostgreSQL database
+[00:00:04.071] Server  LOG     Connected to PostgreSQL database
+[00:00:04.071] Server  LOG     Connected to PostgreSQL database
+[00:00:04.073] Server  LOG     Transactions table created or already exists
+[00:00:04.074] Server  LOG     Items table created or already exists
+[00:00:04.075] Server  LOG     Items fetched from database: 4
+[00:00:04.179] Browser LOG     Response status: 200
+[00:00:04.179] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:00:29.900] Server  LOG      ✓ Compiled in 16ms
+[00:00:29.937] Server  LOG     Connected to PostgreSQL database
+[00:00:29.938] Server  LOG     Items fetched from database: 4
+[00:00:30.376] Browser LOG     Fetching products from API...
+[00:00:30.376] Browser LOG     Response status: 200
+[00:00:30.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:01:05.483] Server  LOG      ✓ Compiled in 36ms
+[00:01:05.542] Server  LOG     Connected to PostgreSQL database
+[00:01:05.545] Server  LOG     Items fetched from database: 4
+[00:01:06.376] Browser LOG     Fetching products from API...
+[00:01:06.376] Browser LOG     Response status: 200
+[00:01:06.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:01:29.113] Server  LOG      ✓ Compiled in 12ms
+[00:01:29.156] Server  LOG     Connected to PostgreSQL database
+[00:01:29.159] Server  LOG     Items fetched from database: 4
+[00:01:29.376] Browser LOG     Fetching products from API...
+[00:01:29.376] Browser LOG     Response status: 200
+[00:01:29.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:01:35.599] Server  LOG     Items fetched from database: 4
+[00:01:35.702] Browser LOG     Fetching products from API...
+[00:01:35.702] Browser LOG     Response status: 200
+[00:01:35.702] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:07.341] Server  LOG     Connected to PostgreSQL database
+[00:02:07.349] Server  LOG     Items fetched from database: 4
+[00:02:07.452] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+      <App pageProps={{}} Component={function Home} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+        <Home>
+          <div className="min-vh-100...">
+            <Head>
+            <header className="bg-white s...">
+              <div className="container ...">
+                <div className="row align-...">
+                  <div className="col">
++                   <img
++                     src="/RTicketLogo.png"
++                     alt="Eminem Concert 2025"
++                     className="h4 mb-0 text-primary fw-bold"
++                     style={{maxWidth:"100%",height:"auto"}}
++                   >
+-                   <h1 className="h4 mb-0 text-primary fw-bold">
+                  ...
+            ...
+      ...
+
+[00:02:07.452] Browser LOG     Fetching products from API...
+[00:02:07.452] Browser LOG     Response status: 200
+[00:02:07.452] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:28.209] Server  LOG      ✓ Compiled in 20ms
+[00:02:28.275] Server  LOG     Connected to PostgreSQL database
+[00:02:28.278] Server  LOG     Items fetched from database: 4
+[00:02:28.285] Server  LOG     Items fetched from database: 4
+[00:02:28.298] Server  LOG     Items fetched from database: 4
+[00:02:29.376] Browser LOG     Fetching products from API...
+[00:02:29.376] Browser LOG     Response status: 200
+[00:02:29.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:29.376] Browser LOG     Fetching products from API...
+[00:02:29.376] Browser LOG     Response status: 200
+[00:02:29.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:29.377] Browser LOG     Fetching products from API...
+[00:02:29.377] Browser LOG     Response status: 200
+[00:02:29.377] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:30.892] Server  LOG      ✓ Compiled in 21ms
+[00:02:30.914] Server  LOG     Items fetched from database: 4
+[00:02:30.954] Server  LOG     Items fetched from database: 4
+[00:02:30.967] Server  LOG     Items fetched from database: 4
+[00:02:31.375] Browser LOG     Fetching products from API...
+[00:02:31.375] Browser LOG     Response status: 200
+[00:02:31.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:31.376] Browser LOG     Fetching products from API...
+[00:02:31.376] Browser LOG     Response status: 200
+[00:02:31.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:31.376] Browser LOG     Fetching products from API...
+[00:02:31.376] Browser LOG     Response status: 200
+[00:02:31.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:35.116] Server  LOG     Items fetched from database: 4
+[00:02:35.225] Browser LOG     Fetching products from API...
+[00:02:35.225] Browser LOG     Response status: 200
+[00:02:35.225] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:02:59.207] Server  LOG      ✓ Compiled in 15ms
+[00:02:59.249] Server  LOG     Connected to PostgreSQL database
+[00:02:59.252] Server  LOG     Items fetched from database: 4
+[00:02:59.274] Server  LOG     Items fetched from database: 4
+[00:02:59.278] Server  LOG     Items fetched from database: 4
+[00:02:59.282] Server  LOG     Items fetched from database: 4
+[00:02:59.374] Browser LOG     Fetching products from API...
+[00:02:59.374] Browser LOG     Response status: 200
+[00:02:59.374] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:00.375] Browser LOG     Fetching products from API...
+[00:03:00.375] Browser LOG     Response status: 200
+[00:03:00.375] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:00.376] Browser LOG     Fetching products from API...
+[00:03:00.376] Browser LOG     Response status: 200
+[00:03:00.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:00.376] Browser LOG     Fetching products from API...
+[00:03:00.376] Browser LOG     Response status: 200
+[00:03:00.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:02.976] Server  LOG     Items fetched from database: 4
+[00:03:03.081] Browser LOG     Fetching products from API...
+[00:03:03.081] Browser LOG     Response status: 200
+[00:03:03.081] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:21.031] Server  LOG      ✓ Compiled in 22ms
+[00:03:21.111] Server  LOG     Connected to PostgreSQL database
+[00:03:21.113] Server  LOG     Items fetched from database: 4
+[00:03:21.118] Server  LOG     Items fetched from database: 4
+[00:03:21.122] Server  LOG     Items fetched from database: 4
+[00:03:21.127] Server  LOG     Items fetched from database: 4
+[00:03:21.131] Server  LOG     Items fetched from database: 4
+[00:03:21.376] Browser LOG     Fetching products from API...
+[00:03:21.376] Browser LOG     Response status: 200
+[00:03:21.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:21.376] Browser LOG     Fetching products from API...
+[00:03:21.376] Browser LOG     Response status: 200
+[00:03:21.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:21.376] Browser LOG     Fetching products from API...
+[00:03:21.376] Browser LOG     Response status: 200
+[00:03:21.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:21.376] Browser LOG     Fetching products from API...
+[00:03:21.376] Browser LOG     Response status: 200
+[00:03:21.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:03:21.376] Browser LOG     Fetching products from API...
+[00:03:21.376] Browser LOG     Response status: 200
+[00:03:21.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:07:12.591] Server  LOG      ✓ Compiled in 94ms
+[00:07:12.645] Server  LOG     Connected to PostgreSQL database
+[00:07:12.649] Server  LOG     Items fetched from database: 4
+[00:07:13.376] Browser LOG     Fetching products from API...
+[00:07:13.376] Browser LOG     Response status: 200
+[00:07:13.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:07:19.304] Server  LOG     Items fetched from database: 4
+[00:07:19.411] Browser LOG     Fetching products from API...
+[00:07:19.411] Browser LOG     Response status: 200
+[00:07:19.411] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:15:47.196] Server  LOG      ✓ Compiled in 261ms
+[00:15:47.275] Server  LOG     Connected to PostgreSQL database
+[00:15:47.279] Server  LOG     Items fetched from database: 4
+[00:15:47.304] Server  LOG     Items fetched from database: 4
+[00:15:48.377] Browser LOG     Fetching products from API...
+[00:15:48.377] Browser LOG     Response status: 200
+[00:15:48.377] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:15:48.377] Browser LOG     Fetching products from API...
+[00:15:48.377] Browser LOG     Response status: 200
+[00:15:48.377] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:16:00.420] Browser LOG     Fetching products from API...
+[00:16:00.443] Server  LOG     Connected to PostgreSQL database
+[00:16:00.452] Server  LOG     Items fetched from database: 4
+[00:16:00.558] Browser LOG     Response status: 200
+[00:16:00.558] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":15},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:16:28.420] Server  LOG     Received POST request body: {}
+[00:16:28.428] Browser LOG     Submitting payload: {"buyer_email":"test@email.com","buyer_name":"Test","buyer_phone":"08123456789","items":[{"id":1,"item_id":"2","quantity":1}]}
+[00:16:28.556] Server  LOG     Connected to PostgreSQL database
+[00:16:28.687] Server  LOG     Creating transaction with data: {}
+[00:16:28.701] Server  LOG     Transaction saved with ID: 9
+[00:16:28.708] Server  LOG     Creating Xendit invoice with data: {}
+[00:16:29.957] Server  LOG     Xendit invoice created: {}
+[00:16:29.969] Browser LOG     Response data: {"invoice_url":"https://checkout-staging.xendit.co/web/692467eccd990a54b41c73d4","success":true,"total_amount":2000000,"transaction_id":9,"xendit_invoice_id":"692467eccd990a54b41c73d4"}
+[00:16:42.859] Server  LOG     Connected to PostgreSQL database
+[00:16:44.893] Server  LOG     Transaction 9 updated to status: paid
+[00:16:56.088] Server  LOG     Connected to PostgreSQL database
+[00:16:56.090] Server  LOG     Items fetched from database: 4
+[00:16:56.276] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:16:56.277] Browser LOG     Fetching products from API...
+[00:16:56.277] Browser LOG     Response status: 200
+[00:16:56.277] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:22:45.475] Server  LOG      ✓ Compiled in 300ms
+[00:24:24.750] Server  LOG      ✓ Compiled in 96ms
+[00:24:24.816] Server  LOG     Connected to PostgreSQL database
+[00:24:24.821] Server  LOG     Items fetched from database: 4
+[00:24:24.832] Server  LOG     Items fetched from database: 4
+[00:24:24.838] Server  LOG     Items fetched from database: 4
+[00:24:25.376] Browser LOG     Fetching products from API...
+[00:24:25.376] Browser LOG     Response status: 200
+[00:24:25.376] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:24:25.377] Browser LOG     Fetching products from API...
+[00:24:25.377] Browser LOG     Response status: 200
+[00:24:25.377] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:24:25.377] Browser LOG     Fetching products from API...
+[00:24:25.377] Browser LOG     Response status: 200
+[00:24:25.377] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:24:43.225] Server  LOG     Connected to PostgreSQL database
+[00:24:43.233] Server  LOG     Items fetched from database: 4
+[00:24:43.349] Browser LOG     Fetching products from API...
+[00:24:43.349] Browser LOG     Response status: 200
+[00:24:43.349] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:25:16.271] Server  LOG      ✓ Compiled in 80ms
+[00:25:16.271] Browser ERROR   Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+[00:25:16.272] Browser ERROR   Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+[00:25:16.272] Browser ERROR   Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+[00:25:16.272] Browser LOG     Refreshing page data due to server-side change
+[00:25:16.277] Browser LOG     Refreshing page data due to server-side change
+[00:25:16.351] Server  ERROR   Invalid hook call. Hooks can only be called inside of the body of a function component. This could happen for one of the following reasons:
+1. You might have mismatching versions of React and the renderer (such as React DOM)
+2. You might be breaking the Rules of Hooks
+3. You might have more than one copy of React in the same app
+See https://react.dev/link/invalid-hook-call for tips about how to debug and fix this problem.
+[00:25:16.447] Server  ERROR    ⨯ TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:16.480] Browser LOG     Refreshing page data due to server-side change
+[00:25:16.480] Browser LOG     Refreshing page data due to server-side change
+[00:25:17.684] Server  ERROR    ⨯ TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:17.916] Server  ERROR    ⨯ TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:18.082] Server  ERROR    ⨯ TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:18.232] Server  ERROR    ⨯ TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:18.360] Server  ERROR    ⨯ TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:18.482] Server  ERROR    ⨯ TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:18.783] Browser ERROR   uncaughtError: TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:19.028] Browser ERROR   uncaughtError: TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:19.425] Browser ERROR   uncaughtError: TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:19.982] Browser ERROR   uncaughtError: TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:20.203] Browser ERROR   uncaughtError: TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:20.410] Browser ERROR   uncaughtError: TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:20.490] Browser ERROR   uncaughtError: TypeError: Cannot read properties of null (reading 'useEffect')
+[00:25:35.383] Server  LOG      ✓ Compiled in 86ms
+[00:26:07.402] Server  LOG     Connected to PostgreSQL database
+[00:26:07.405] Server  LOG     Items fetched from database: 4
+[00:26:07.509] Browser LOG     Fetching products from API...
+[00:26:07.509] Browser LOG     Response status: 200
+[00:26:07.509] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:26:51.420] Server  LOG      ✓ Compiled in 141ms
+[00:26:51.562] Server  LOG     Connected to PostgreSQL database
+[00:26:51.640] Server  LOG     Items fetched from database: 4
+[00:26:52.381] Browser LOG     Fetching products from API...
+[00:26:52.381] Browser LOG     Response status: 200
+[00:26:52.381] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:26:54.567] Server  LOG     Items fetched from database: 4
+[00:26:54.686] Browser LOG     Fetching products from API...
+[00:26:54.686] Browser LOG     Response status: 200
+[00:26:54.686] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:28:20.452] Server  LOG      ✓ Compiled in 76ms
+[00:28:20.512] Server  LOG     Connected to PostgreSQL database
+[00:28:20.518] Server  LOG     Items fetched from database: 4
+[00:28:20.527] Server  LOG     Items fetched from database: 4
+[00:28:21.375] Browser LOG     Fetching products from API...
+[00:28:21.375] Browser LOG     Response status: 200
+[00:28:21.375] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:28:21.375] Browser LOG     Fetching products from API...
+[00:28:21.375] Browser LOG     Response status: 200
+[00:28:21.375] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:28:52.843] Server  LOG      ✓ Compiled in 55ms
+[00:28:59.575] Server  LOG      ✓ Compiled in 21ms
+[00:29:33.790] Server  LOG      ✓ Compiled in 68ms
+[00:29:39.218] Server  LOG      ✓ Compiled in 20ms
+[00:29:42.575] Server  LOG     Connected to PostgreSQL database
+[00:29:42.594] Server  LOG     Items fetched from database: 4
+[00:29:42.701] Browser LOG     Fetching products from API...
+[00:29:42.701] Browser LOG     Response status: 200
+[00:29:42.701] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":14},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}
+[00:29:54.680] Server  LOG     Received POST request body: {}
+[00:29:54.691] Server  LOG     Connected to PostgreSQL database
+[00:29:54.695] Server  LOG     Creating transaction with data: {}
+[00:29:54.698] Server  LOG     Transaction saved with ID: 10
+[00:29:54.700] Server  LOG     Creating Xendit invoice with data: {}
+[00:29:54.770] Browser LOG     Submitting payload: {"buyer_email":"test@email.com","buyer_name":"test","buyer_phone":"08123456789","items":[{"id":1,"item_id":"2","quantity":1}]}
+[00:29:55.195] Server  LOG     Xendit invoice created: {}
+[00:29:55.202] Browser LOG     Response data: {"invoice_url":"https://checkout-staging.xendit.co/web/69246b129101a99ffd9d50b7","success":true,"total_amount":2000000,"transaction_id":10,"xendit_invoice_id":"69246b129101a99ffd9d50b7"}
+[00:30:06.061] Server  LOG     Connected to PostgreSQL database
+[00:30:08.083] Server  LOG     Transaction 10 updated to status: paid
+[00:30:16.076] Server  LOG     Items fetched from database: 4
+[00:30:16.180] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:30:16.180] Browser LOG     Fetching products from API...
+[00:30:16.180] Browser LOG     Response status: 200
+[00:30:16.180] Browser LOG     Products data: {"data":[{"created_at":"2025-11-22T03:36:04.213Z","description":"Ticket Regular Eminem \"Concert 2025\"","id":4,"is_active":true,"name":"Eminem \"Concert 2025\" - Regular","price":"500000.00","stock":21},{"created_at":"2025-11-22T03:36:04.212Z","description":"Ticket Tribun Eminem \"Concert 2025\"","id":3,"is_active":true,"name":"Eminem \"Concert 2025\" - Tribun","price":"1000000.00","stock":19},{"created_at":"2025-11-22T03:36:04.211Z","description":"Ticket VIP Eminem \"Concert 2025\"","id":2,"is_active":true,"name":"Eminem \"Concert 2025\" - VIP","price":"2000000.00","stock":13},{"created_at":"2025-11-22T03:36:04.210Z","description":"Ticket VVIP Eminem \"Concert 2025\"","id":1,"is_active":true,"name":"Eminem \"Concert 2025\" - VVIP","price":"3000000.00","stock":10}],"success":true}

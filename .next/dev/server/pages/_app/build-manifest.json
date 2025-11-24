@@ -1,0 +1,23 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [],
+  "pages": {
+    "/_app": [
+      "static/chunks/6c526_next_dist_compiled_4cfd67ee._.js",
+      "static/chunks/6c526_next_dist_shared_lib_4d813c9f._.js",
+      "static/chunks/6c526_next_dist_client_3dbdfa59._.js",
+      "static/chunks/6c526_next_dist_7f20a99d._.js",
+      "static/chunks/6c526_next_app_617c75a1.js",
+      "static/chunks/[next]_entry_page-loader_ts_950374b9._.js",
+      "static/chunks/6c526_react-dom_291129a9._.js",
+      "static/chunks/6c526_13e331a0._.js",
+      "static/chunks/[root-of-the-server]__3b4ef138._.js",
+      "static/chunks/ecommerce-system-raden_pages__app_2da965e7._.js",
+      "static/chunks/turbopack-ecommerce-system-raden_pages__app_5068cf85._.js"
+    ]
+  },
+  "ampFirstPages": []
+}
